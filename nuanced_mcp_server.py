@@ -801,5 +801,9 @@ Please provide a thorough analysis to help me make informed decisions about modi
 """
 
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server."""
     mcp.run()
+
+if __name__ == "__main__":
+    main()
